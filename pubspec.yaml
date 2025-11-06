@@ -1,0 +1,14 @@
+name: flutter_application_1
+description: A new Flutter project.
+
+environment:
+  sdk: '^3.8.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.1.2
+
+flutter:
+  uses-material-design: true
